@@ -9,7 +9,7 @@ This folder contains beginner-friendly solutions for all **8 Pointer Related Pro
 - `*ptr` means **the value at the address** stored in `ptr`.
 - `%p` prints an address (pass it as `(void *)` to `printf`).
 - A pointer's address output can change between program runs.
-- 
+  
 ## Compile
 
 ```bash
