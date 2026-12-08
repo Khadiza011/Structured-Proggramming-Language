@@ -6,6 +6,10 @@ This folder contains beginner-friendly solutions for the **27 Function Related P
 
 | No. | File | Topic |
 |---|---|---|
+| * | `add_two_numbers.c` | 	Function with arguments and return value |
+| * | `no_argument_no_return.c` | 	No arguments, no return value |
+| * | `no_argument_with_return.c` | No arguments, with return value |
+| * | `with_argument_no_return.c` | 	With argument, no return value |
 | 01 | `01_custom_message.c` | Print a message using a function |
 | 02 | `02_print_input_character.c` | Pass and print a character |
 | 03 | `03_even_or_odd.c` | Even or odd |
