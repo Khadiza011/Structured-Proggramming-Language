@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09182b"/>
+      <stop offset="100%" stop-color="#193b60"/>
+    </linearGradient>
+
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#78a9dc" stroke-width="0.5" opacity="0.12"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="360" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="20" fill="url(#grid)"/>
+
+  <path d="M620 360 Q850 80 1280 180 V340 Q1280 360 1260 360Z" fill="#315b85" opacity="0.12"/>
+
+  <!-- Title Section -->
+  <g font-family="Arial, sans-serif">
+    <rect x="64" y="40" width="65" height="5" rx="2.5" fill="#82b5ef"/>
+
+    <text x="64" y="78" fill="#82b5ef" font-size="16" letter-spacing="3">
+      SPL / C PROGRAMMING
+    </text>
+
+    <text x="60" y="154" fill="#f2f7ff" font-size="59" font-weight="bold">
+      Pattern Printing
+    </text>
+
+    <text x="64" y="202" fill="#b8d3ef" font-size="23">
+      Learn rows, columns, spaces and symbols.
+    </text>
+
+    <text x="64" y="236" fill="#b8d3ef" font-size="23">
+      Nested loops turn logic into patterns.
+    </text>
+
+    <path d="M64 275H650" stroke="#416b96" stroke-width="1"/>
+
+    <text x="64" y="309" fill="#82b5ef" font-size="15" letter-spacing="2">
+      STARS / NUMBERS / ALPHABETS / SHAPES
+    </text>
+  </g>
+
+  <!-- Pattern Cards -->
+  <g fill="#0c2035" stroke="#315b85" stroke-width="1.5">
+    <rect x="760" y="30" width="215" height="140" rx="12"/>
+    <rect x="995" y="30" width="215" height="140" rx="12"/>
+    <rect x="760" y="188" width="215" height="140" rx="12"/>
+    <rect x="995" y="188" width="215" height="140" rx="12"/>
+  </g>
+
+  <!-- Star Pyramid -->
+  <g font-family="monospace" font-size="18" fill="#e7f2ff" text-anchor="middle" xml:space="preserve">
+    <text x="867" y="56">*</text>
+    <text x="867" y="79">* *</text>
+    <text x="867" y="102">* * *</text>
+    <text x="867" y="125">* * * *</text>
+    <text x="867" y="148">* * * * *</text>
+  </g>
+
+  <!-- Number Triangle -->
+  <g font-family="monospace" font-size="18" fill="#a5d0ff" xml:space="preserve">
+    <text x="1035" y="56">1</text>
+    <text x="1035" y="79">1 2</text>
+    <text x="1035" y="102">1 2 3</text>
+    <text x="1035" y="125">1 2 3 4</text>
+    <text x="1035" y="148">1 2 3 4 5</text>
+  </g>
+
+  <!-- Alphabet Pyramid -->
+  <g font-family="monospace" font-size="18" fill="#a5d0ff" text-anchor="middle" xml:space="preserve">
+    <text x="867" y="214">A</text>
+    <text x="867" y="237">A B</text>
+    <text x="867" y="260">A B C</text>
+    <text x="867" y="283">A B C D</text>
+    <text x="867" y="306">A B C D E</text>
+  </g>
+
+  <!-- Hollow Square -->
+  <g font-family="monospace" font-size="18" fill="#e7f2ff" text-anchor="middle" xml:space="preserve">
+    <text x="1102" y="214">* * * * *</text>
+    <text x="1102" y="237">*       *</text>
+    <text x="1102" y="260">*       *</text>
+    <text x="1102" y="283">*       *</text>
+    <text x="1102" y="306">* * * * *</text>
+  </g>
+</svg>
