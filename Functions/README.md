@@ -15,7 +15,9 @@ This folder contains beginner-friendly solutions for the **27 Function Related P
 | * | `find_minimum_using_function.c` | 		Finding the minimum element |
 | * | `find_even_numbers_using_function.c` | 		Finding even numbers |
 | * | `return_array_from_function.c` | 	Returning a pointer to a static array |
-
+| * | `swap_using_pointers.c` | 	Swapping two numbers using pointers |
+| * | `pass_addresses_to_function.c` | 		Passing addresses to a function |
+| * | `increment_using_pointer.c` | 		Incrementing a value using a pointer |
 | 01 | `01_custom_message.c` | Print a message using a function |
 | 02 | `02_print_input_character.c` | Pass and print a character |
 | 03 | `03_even_or_odd.c` | Even or odd |
