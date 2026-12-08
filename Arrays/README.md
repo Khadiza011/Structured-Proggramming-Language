@@ -3,8 +3,6 @@
 </p>
 <p align="center">
   <a href="../README.md"><img src="https://img.shields.io/badge/SPL-Home-245b8c?style=flat-square&labelColor=102740" alt="SPL"></a>
-  <a href="1D%20Array/README.md"><img src="https://img.shields.io/badge/1D_Array-18_programs-245b8c?style=flat-square&labelColor=102740" alt="1D Array"></a>
-  <a href="2D%20Array/README.md"><img src="https://img.shields.io/badge/2D_Array-14_programs-245b8c?style=flat-square&labelColor=102740" alt="2D Array"></a>
 </p>
 
 ## Introduction
