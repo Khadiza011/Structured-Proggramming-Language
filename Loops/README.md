@@ -229,10 +229,6 @@ Try each problem before opening the source code. The following files are availab
 | Program | Task |
 | --- | --- |
 | [EvenNumbers.c](./EvenNumbers.c) | Print even numbers |
-| [Factorial.c](./Factorial.c) | Calculate factorial |
-| [FibonacciSeries.c](./FibonacciSeries.c) | Generate the Fibonacci series |
-| [GCD.c](./GCD.c) | Find the greatest common divisor |
-| [LCM.c](./LCM.c) | Find the least common multiple |
 | [NumberAdjustmentMenu.c](./NumberAdjustmentMenu.c) | Adjust a number through a menu |
 | [Palindrome.c](./Palindrome.c) | Check a palindrome |
 | [Power_Of_Two_Check.c](./Power_Of_Two_Check.c) | Check whether a number is a power of two |
