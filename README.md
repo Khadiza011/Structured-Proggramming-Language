@@ -1,13 +1,14 @@
 <p align="center">
-  <img src="assets/spl-banner.svg" alt="Structured Proggramming Language — C programming" width="100%">
+  <a href="https://en.cppreference.com/w/c">
+    <img src="https://img.shields.io/badge/Language-C-2563eb?style=flat-square&logo=c&logoColor=white" alt="C">
+  </a>
+  <a href="https://www.codeblocks.org/">
+    <img src="https://img.shields.io/badge/IDE-Code%3A%3ABlocks-334155?style=flat-square" alt="Code::Blocks">
+  </a>
+  <a href="https://gcc.gnu.org/">
+    <img src="https://img.shields.io/badge/Compiler-GCC-334155?style=flat-square" alt="GCC">
+  </a>
 </p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Language-C-2563eb?style=flat-square&logo=c&logoColor=white" alt="C">
-  <img src="https://img.shields.io/badge/IDE-Code%3A%3ABlocks-334155?style=flat-square" alt="Code::Blocks">
-  <img src="https://img.shields.io/badge/Compiler-GCC-334155?style=flat-square" alt="GCC">
-</p>
-
 
 Welcome to my **Structured Programming Language (SPL)** repository! 
 
