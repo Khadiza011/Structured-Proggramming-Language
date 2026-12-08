@@ -1,8 +1,33 @@
 # Structured Programming Language (SPL)
 
+<p align="center">
+  <img src="assets/spl-banner.svg" alt="Structured Proggramming Language — C programming" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C-2563eb?style=flat-square&logo=c&logoColor=white" alt="C">
+  <img src="https://img.shields.io/badge/IDE-Code%3A%3ABlocks-334155?style=flat-square" alt="Code::Blocks">
+  <img src="https://img.shields.io/badge/Compiler-GCC-334155?style=flat-square" alt="GCC">
+</p>
+
+
 Welcome to my **Structured Programming Language (SPL)** repository! 
 
 This repository contains my C programming codes, course materials, lab assignments, and practice problems. It is organized to support my learning journey and help me revise important programming concepts throughout my academic studies.
+
+## Explore the Repository
+
+| Topic | What you'll find |
+| :--- | :--- |
+| [Loops](Loops/) | Iteration, nested loops, and pattern printing |
+| [Arrays](Arrays/) | One-dimensional arrays, matrices, and array operations |
+| [Functions](Functions/) | Modular programming and function-based problem solving |
+| [Strings](Strings/) | Character arrays and string operations |
+| [Pointers](Pointers/) | Addresses, dereferencing, and pointer operations |
+| [Structures](Structures/) | User-defined data types and related exercises |
+| [File Handling](File%20Handling/) | Reading and writing files in C |
+| [Practice Problems](Practice%20Problems/) | Additional exercises for building problem-solving skills |
+
 
 ## Programming Language
 
@@ -20,18 +45,6 @@ The main purpose of this repository is to:
 - Keep track of my learning progress throughout the course.
 - Maintain a useful collection of codes for future revision and reference.
 
-## Topics Covered
-
-- Basic Programs
-- Loops
-- Functions
-- Arrays
-- Strings
-- Pointers
-- Structures
-- File Handling
-- Practice Problems
-
 ## Development Environment
 
 All programs in this repository are written in C and developed using **Code::Blocks IDE**.
@@ -46,6 +59,29 @@ To run these programs, you can install Code::Blocks with a supported GCC compile
 4. Copy or open the desired program.
 5. Build and run the program to see the output.
 6. Modify the code and practice different inputs to improve your understanding.
+
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Khadiza011/Structured-Proggramming-Language.git
+```
+
+Open any `.c` file in Code::Blocks and select **Build and Run**, or compile a standalone program using GCC:
+
+```bash
+gcc program.c -o program
+./program
+```
+
+Replace `program.c` with the source file you want to run.
+
+---
+
+<p align="center"><sub>Learn the logic. Practice the code. Keep improving.</sub></p>
+
 
 ---
 
