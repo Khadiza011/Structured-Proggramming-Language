@@ -2,13 +2,6 @@
 
 This folder contains beginner-friendly solutions for the **27 Function Related Problems** from the provided practice sheet.
 
-## Goals
-- Simple C syntax
-- Function-based solutions
-- Short, useful comments
-- File names start with the problem number
-- Sample input/output style follows the sheet where the sheet is internally consistent
-
 ## Files
 
 | No. | File | Topic |
