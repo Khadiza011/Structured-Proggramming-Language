@@ -27,15 +27,6 @@ Index:    0   1   2   3   4
 | [1D Array](1D%20Array/README.md) | Indexing, traversal, searching and sorting | 18 |
 | [2D Array](2D%20Array/README.md) | Rows, columns and matrix operations | 14 |
 
-## Topics
-
-* [1D Array](1D%20Array/README.md)
-* [2D Array](2D%20Array/README.md)
-* Array Traversal
-* Sum of Elements
-* Maximum and Minimum
-* Matrix Operations
-
 ## 1D Array
 
 A one-dimensional array stores elements in a single row.
@@ -91,35 +82,7 @@ int matrix[2][3] = {{1, 2, 3}, {4, 5, 6}};
 * Student result tables
 * Game boards
 * Seating arrangements
-
-## Array Traversal
-
-Array traversal means visiting every element of an array one by one.
-
-### Example
-
-```text
-Array = [5, 10, 15, 20]
-```
-
-Traversal order:
-
-```text
-5 → 10 → 15 → 20
-```
-
-Array traversal is used for displaying, searching, counting, and modifying elements.
-
-## Sum, Maximum and Minimum
-
-The sum is obtained by adding each element. The maximum and minimum can be found by comparing each value with the current largest and smallest values.
-
-For `[5, 10, 15, 20]`, the sum is `50`, the maximum is `20`, and the minimum is `5`.
-
-## Matrix Operations
-
-Matrix operations are performed using two-dimensional arrays.
-
+  
 ### Common Matrix Operations
 
 * Matrix addition
