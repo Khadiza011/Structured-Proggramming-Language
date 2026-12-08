@@ -22,7 +22,7 @@ This repository contains my C programming codes, course materials, lab assignmen
 | Topic | What you'll find |
 | :--- | :--- |
 | [Loops](Loops/) | Iteration, nested loops, and pattern printing |
-| [Arrays](Arrays/) | One-dimensional arrays, matrices, and array operations |
+| [Arrays](Arrays/) | One-dimensional Two-dimensional arrays, matrices, and array operations |
 | [Functions](Functions/) | Modular programming and function-based problem solving |
 | [Strings](Strings/) | Character arrays and string operations |
 | [Pointers](Pointers/) | Addresses, dereferencing, and pointer operations |
