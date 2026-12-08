@@ -1,3 +1,6 @@
+ <p align="center">
+  <img src="assets/spl-banner.svg" alt="Structured Proggramming Language — C programming" width="100%">
+</p>
 <p align="center">
   <a href="https://en.cppreference.com/w/c">
     <img src="https://img.shields.io/badge/Language-C-2563eb?style=flat-square&logo=c&logoColor=white" alt="C">
