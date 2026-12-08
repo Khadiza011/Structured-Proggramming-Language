@@ -189,8 +189,12 @@ For programs intended to terminate, provide a reachable stopping condition or `b
 
 ## Practice Problem Sheet
 
+## Practice Problem Sheet
+
 <p align="center">
-  <a href="./04%20Loop.pdf"><img src="https://img.shields.io/badge/Problem_Sheet-View_PDF-294f80?style=for-the-badge&amp;labelColor=0b172c" alt="View Loop Practice Problem Sheet"></a>
+  <a href="./Loop.pdf">
+    <img src="https://img.shields.io/badge/Problem_Sheet-View_PDF-294f80?style=for-the-badge&labelColor=0b172c" alt="View Loop Practice Problem Sheet">
+  </a>
 </p>
 
 The worksheet contains 20 questions with sample inputs, expected outputs and difficulty levels. Try solving the problems independently before referring to the available programs.
