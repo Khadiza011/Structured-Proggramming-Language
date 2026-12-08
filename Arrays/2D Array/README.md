@@ -95,7 +95,7 @@ The original worksheet contains 15 problems across six pages, with sample inputs
 
 ## Practice Problems
 
-Difficulty: `★` Easy · `★★` Intermediate · `★★★` Challenging (worksheet ratings).
+Difficulty: `★` Easy · `★★` Intermediate · `★★★` ·
 
 | No. | Problem | Task | Difficulty | Source code |
 | :--: | :-- | :-- | :--: | :--: |
