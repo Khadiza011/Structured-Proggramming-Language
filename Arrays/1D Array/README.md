@@ -62,8 +62,9 @@ The first loop stores the input values. The second loop visits and prints each e
 - Set operations: intersection, union and difference
 
 ## Practice Problem Sheet
-<p align="center">
-[![Open practice sheet](https://img.shields.io/badge/Problem_Sheet-View_PDF-173b6d?style=for-the-badge&labelColor=0b1630)](./1D_Array_related_problems.pdf)</p>
+
+[![Open practice sheet](https://img.shields.io/badge/Problem_Sheet-View_PDF-173b6d?style=for-the-badge&labelColor=0b1630)](./1D_Array_related_problems.pdf)
+
 
 The original worksheet contains 16 numbered problems, including sample inputs, sample outputs and difficulty levels. Try solving each problem before opening its corresponding source code.
 
