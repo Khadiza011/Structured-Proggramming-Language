@@ -5,7 +5,7 @@
 <p align="center">
   <a href="../../README.md"><img src="https://img.shields.io/badge/SPL-Home-173b6d?style=flat-square&amp;labelColor=0b1630" alt="Home"></a>
   <a href="../README.md"><img src="https://img.shields.io/badge/Topic-Arrays-173b6d?style=flat-square&amp;labelColor=0b1630" alt="Arrays"></a>
-  <a href="#practice-problems"><img src="https://img.shields.io/badge/Practice-15_Problems-173b6d?style=flat-square&amp;labelColor=0b1630" alt="15 problems"></a>
+  <a href="#practice-problems"><img src="https://img.shields.io/badge/Practice-15_Problems-173b6d?style=flat-square&amp;labelColor=0b1630" alt="Practice Problems"></a>
 </p>
 
 ## Introduction
