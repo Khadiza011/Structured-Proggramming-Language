@@ -18,6 +18,11 @@ This folder contains beginner-friendly solutions for the **27 Function Related P
 | * | `swap_using_pointers.c` | 	Swapping two numbers using pointers |
 | * | `pass_addresses_to_function.c` | 		Passing addresses to a function |
 | * | `increment_using_pointer.c` | 		Incrementing a value using a pointer |
+| * | `area_of_triangle_using_function.c` | 		Arguments and return value |
+| * | `check_prime_using_function.c` | 			Void function with loop |
+| * | `generate_prime_numbers_using_function.c` | 		Function with return value and loop |
+| * | `multiplication_table_using_function.c` | 			Void function with loop |
+| * | `square_of_sum_using_functions.c` | 			Multiple functions |
 | 01 | `01_custom_message.c` | Print a message using a function |
 | 02 | `02_print_input_character.c` | Pass and print a character |
 | 03 | `03_even_or_odd.c` | Even or odd |
