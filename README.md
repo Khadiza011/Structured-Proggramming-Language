@@ -3,15 +3,15 @@
 </p>
 <p align="center">
   <a href="https://en.cppreference.com/w/c">
-    <img src="https://img.shields.io/badge/Language-C-173b6d?style=flat-square&logo=c&logoColor=ffffff&labelColor=0b1630" alt="C">
+    <img src="https://img.shields.io/badge/Language-C-1f4fa3?style=flat-square&logo=c&logoColor=ffffff&labelColor=0b1630" alt="C">
   </a>
   <a href="https://www.codeblocks.org/">
-    <img src="https://img.shields.io/badge/IDE-Code::Blocks-173b6d?style=flat-square&logoColor=ffffff&labelColor=0b1630" alt="Code::Blocks">
+    <img src="https://img.shields.io/badge/IDE-Code::Blocks-1f4fa3?style=flat-square&logoColor=ffffff&labelColor=0b1630" alt="Code::Blocks">
   </a>
   <a href="https://gcc.gnu.org/">
-    <img src="https://img.shields.io/badge/Compiler-GCC-173b6d?style=flat-square&logoColor=ffffff&labelColor=0b1630" alt="GCC">
+    <img src="https://img.shields.io/badge/Compiler-GCC-1f4fa3?style=flat-square&logoColor=ffffff&labelColor=0b1630" alt="GCC">
   </a>
-</p>
+</p></p>
 
 Welcome to my **Structured Programming Language (SPL)** repository! 
 
