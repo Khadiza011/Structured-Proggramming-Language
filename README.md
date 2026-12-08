@@ -3,13 +3,13 @@
 </p>
 <p align="center">
   <a href="https://en.cppreference.com/w/c">
-    <img src="https://img.shields.io/badge/Language-C-2563eb?style=flat-square&logo=c&logoColor=white" alt="C">
+    <img src="https://img.shields.io/badge/Language-C-173b6d?style=flat-square&logo=c&logoColor=ffffff&labelColor=0b1630" alt="C">
   </a>
   <a href="https://www.codeblocks.org/">
-    <img src="https://img.shields.io/badge/IDE-Code%3A%3ABlocks-334155?style=flat-square" alt="Code::Blocks">
+    <img src="https://img.shields.io/badge/IDE-Code::Blocks-173b6d?style=flat-square&logoColor=ffffff&labelColor=0b1630" alt="Code::Blocks">
   </a>
   <a href="https://gcc.gnu.org/">
-    <img src="https://img.shields.io/badge/Compiler-GCC-334155?style=flat-square" alt="GCC">
+    <img src="https://img.shields.io/badge/Compiler-GCC-173b6d?style=flat-square&logoColor=ffffff&labelColor=0b1630" alt="GCC">
   </a>
 </p>
 
