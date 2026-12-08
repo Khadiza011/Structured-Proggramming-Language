@@ -10,6 +10,12 @@ This folder contains beginner-friendly solutions for the **27 Function Related P
 | * | `no_argument_no_return.c` | 	No arguments, no return value |
 | * | `no_argument_with_return.c` | No arguments, with return value |
 | * | `with_argument_no_return.c` | 	With argument, no return value |
+| * | `print_array_using_function.c` | Passing and printing an array |
+| * | `sum_of_array_using_function.c` | 		Sum of array elements |
+| * | `find_minimum_using_function.c` | 		Finding the minimum element |
+| * | `find_even_numbers_using_function.c` | 		Finding even numbers |
+| * | `return_array_from_function.c` | 	Returning a pointer to a static array |
+
 | 01 | `01_custom_message.c` | Print a message using a function |
 | 02 | `02_print_input_character.c` | Pass and print a character |
 | 03 | `03_even_or_odd.c` | Even or odd |
