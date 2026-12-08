@@ -61,16 +61,22 @@ The first loop stores the input values. The second loop visits and prints each e
 - Sorting and removing duplicates
 - Set operations: intersection, union and difference
 
-## Practice Problem Sheet
+<h2 align="left">Practice Problem Sheet</h2>
 
-[![Open practice sheet](https://img.shields.io/badge/Problem_Sheet-View_PDF-173b6d?style=for-the-badge&labelColor=0b1630)](./1D_Array_related_problems.pdf)
-
+<p align="center">
+  <a href="./1D_Array_related_problems.pdf">
+    <img src="https://img.shields.io/badge/PROBLEM%20SHEET-0b1630?style=for-the-badge&logoColor=white" alt="Problem Sheet">
+  </a>
+  <a href="./1D_Array_related_problems.pdf">
+    <img src="https://img.shields.io/badge/VIEW%20PDF-173b6d?style=for-the-badge&logoColor=white" alt="View PDF">
+  </a>
+</p>
 
 The original worksheet contains 16 numbered problems, including sample inputs, sample outputs and difficulty levels. Try solving each problem before opening its corresponding source code.
 
 ## Practice Problems
 
-Difficulty: `★` Easy · `★★` Intermediate · `★★★` .
+Difficulty: `★` Easy · `★★` Intermediate · `★★★` ·
 
 | No. | Problem | Task | Difficulty | Solution |
 | :--: | :-- | :-- | :--: | :--: |
