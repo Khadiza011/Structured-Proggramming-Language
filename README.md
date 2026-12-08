@@ -1,5 +1,3 @@
-# Structured Programming Language (SPL)
-
 <p align="center">
   <img src="assets/spl-banner.svg" alt="Structured Proggramming Language — C programming" width="100%">
 </p>
