@@ -22,10 +22,10 @@ Index:    0   1   2   3   4
 
 ## Explore the Arrays Folder
 
-| Section | Focus | Programs |
-| :--- | :--- | ---: |
-| [1D Array](1D%20Array/README.md) | Indexing, traversal, searching and sorting | 18 |
-| [2D Array](2D%20Array/README.md) | Rows, columns and matrix operations | 14 |
+| Section | Focus |
+| :--- | :--- |
+| [1D Array](1D%20Array/README.md) | Indexing, traversal, searching and sorting | 
+| [2D Array](2D%20Array/README.md) | Rows, columns and matrix operations | 
 
 ## 1D Array
 
