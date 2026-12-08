@@ -115,8 +115,6 @@ Difficulty: `★` Easy · `★★` Intermediate · `★★★` Challenging (work
 | 14 | Replace Duplicates | Keep first occurrences and replace subsequent duplicates with -1. | ★★★ | [C Code](./14.replace_duplicates_matrix.c) |
 | 15 | Sum of Matrix Elements | Calculate the sum of all matrix elements. | ★ | [C Code](./15.sum_matrix_elements.c) |
 
-*Practice task* indicates that no dedicated matching source file was identified in the repository snapshot. The related example for question 1 reads rows and columns separately rather than deriving the size from the total element count.
-
 ## Additional Programs
 
 | Program | Description |
