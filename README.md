@@ -82,7 +82,7 @@ Replace `program.c` with the source file you want to run.
 
 ---
 
-<p align="center"><sub>Learn the logic. Practice the code. Keep improving.</sub></p>
+<p align="center">Learn the logic. Practice the code. Keep improving.</p>
 
 
 ---
